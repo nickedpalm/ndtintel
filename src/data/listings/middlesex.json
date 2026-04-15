@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "advanced-powder-solutions-middlesex",
+    "name": "Advanced Powder Solutions",
+    "city": "middlesex",
+    "state": "NJ",
+    "address": "301 Smalley Avenue, Middlesex, NJ 08846",
+    "lat": 40.5840348,
+    "lng": -74.4748794,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Service provider in nondestructive testing.",
+    "certifications": [],
+    "services": [
+      "Nondestructive Testing Services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:56",
+    "sentiment": null
+  }
+]

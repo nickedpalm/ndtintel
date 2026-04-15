@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "proenergy-services-sedalia",
+    "name": "ProEnergy Services",
+    "city": "sedalia",
+    "state": "MO",
+    "address": "2001 PROENERGY Blvd., Sedalia, MO 65301",
+    "lat": 38.7098314,
+    "lng": -93.2295515,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides nondestructive testing services in Sedalia, Missouri.",
+    "certifications": [],
+    "services": [
+      "Nondestructive testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:41",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "edm-international-inc-fort-collins",
+    "name": "EDM International, Inc.",
+    "city": "fort-collins",
+    "state": "CO",
+    "address": "4001 Automation Way, Fort Collins, CO 80525-3479",
+    "lat": 40.532326,
+    "lng": -105.0426609,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Nondestructive Testing (NDT) Services Provider in Colorado.",
+    "certifications": [],
+    "services": [
+      "Nondestructive Testing (NDT)"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:48",
+    "sentiment": null
+  }
+]

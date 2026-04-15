@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "calumet-testing-services-illinois-serves-il-in-mi-wi",
+    "name": "Calumet Testing Services",
+    "city": "illinois-serves-il-in-mi-wi",
+    "state": "IL",
+    "address": "Not provided in search results",
+    "lat": 0,
+    "lng": 0,
+    "phone": "Not provided in search results",
+    "website": "https://www.calumettesting.com",
+    "email": "cts@calumettesting.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Local nondestructive testing (NDT) contractor and materials testing facility serving manufacturing and construction industries. Over 35 years of experience with over 500 active customers.",
+    "certifications": [],
+    "services": [
+      "Nondestructive testing",
+      "Materials testing",
+      "Inspection services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:22",
+    "sentiment": null
+  }
+]

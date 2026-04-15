@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "eagle-testing-company-chattanooga",
+    "name": "Eagle Testing Company",
+    "city": "chattanooga",
+    "state": "TN",
+    "address": "4015 Divine Ave., Chattanooga, TN 37407",
+    "lat": 34.9969776,
+    "lng": -85.2952186,
+    "phone": "4238674005",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides non-destructive testing, mechanical testing, radiography, ultrasonic testing, visual, dye penetrant, and magnetic particle testing for energy, pulp/paper, chemical sectors.",
+    "certifications": [],
+    "services": [
+      "Industrial radiography",
+      "Phased array UT",
+      "PT",
+      "MT"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:27",
+    "sentiment": null
+  }
+]

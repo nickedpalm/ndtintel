@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "american-institute-of-nondestructive-testing-baxter",
+    "name": "American Institute of Nondestructive Testing",
+    "city": "baxter",
+    "state": "MN",
+    "address": "",
+    "lat": 46.3433005,
+    "lng": -94.286666,
+    "phone": "1776259763",
+    "website": "https://www.trainingndt.com/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides online and hands-on NDT and CWI training services in Baxter, MN.",
+    "certifications": [],
+    "services": [
+      "NDT training",
+      "CWI training"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:15",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "tri-state-nondestructive-testing-inc-staten-island",
+    "name": "Tri-State Nondestructive Testing, Inc.",
+    "city": "staten-island",
+    "state": "NY",
+    "address": "5379 Arthur Kill Rd., Staten Island, NY 10307",
+    "lat": 40.5134183,
+    "lng": -74.2482858,
+    "phone": "1776260168",
+    "website": "http://www.tristatendt.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Specializes in nondestructive testing for pharmaceutical, petrochemical, refrigeration, electric utilities, railroads, paper mills, and other industries; performs on-site construction testing and special inspections.",
+    "certifications": [],
+    "services": [
+      "Nondestructive Testing",
+      "Materials Testing",
+      "Special Inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:50",
+    "sentiment": null
+  }
+]

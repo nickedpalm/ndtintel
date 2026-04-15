@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "inserve-mechanical-integrity-group-colorado-springs",
+    "name": "InServe Mechanical Integrity Group",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "address": "",
+    "lat": 38.8339578,
+    "lng": -104.825348,
+    "phone": "1769032887",
+    "website": "https://inservemechanical.com/locations/ndt-inspection-colorado-springs-colorado/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers tank inspection, NDE/NDT, engineering, risk based inspection, and consulting services for downstream, midstream, and upstream plants.",
+    "certifications": [],
+    "services": [
+      "storage tank inspections",
+      "asset management",
+      "coatings and linings",
+      "intelligent access",
+      "maintenance solutions"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:48",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "storage tank inspections",
+        "asset management",
+        "coatings and linings",
+        "intelligent access",
+        "maintenance solutions"
+      ],
+      "highlights": [
+        {
+          "text": "InServe is a great company for all of your Tank Inspection, NDE/NDT, Engineering, Risk Based Inspection, and Consulting services. Brianna A.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Offers tank inspection, NDE/NDT, engineering, risk based inspection, and consulting services for downstream, midstream, and upstream plants."
+    }
+  },
+  {
+    "slug": "non-destructive-testing-professionals-colorado-springs",
+    "name": "Non Destructive Testing Professionals",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "address": "720 Citadel Dr, Colorado Springs, CO 80927",
+    "lat": 38.8438092,
+    "lng": -104.7589195,
+    "phone": "9184012731",
+    "website": "http://www.ndtprofessionals.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides non-destructive testing services including UT, VT, MT, phased array, and inspections.",
+    "certifications": [],
+    "services": [
+      "UT",
+      "VT",
+      "MT",
+      "phased array",
+      "inspections",
+      "NDT"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:48",
+    "sentiment": null
+  }
+]

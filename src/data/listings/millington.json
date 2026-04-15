@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "world-testing-inc-field-office-millington",
+    "name": "World Testing, Inc. Field Office",
+    "city": "millington",
+    "state": "TN",
+    "address": "5123 Navy Rd., Millington, TN 38053",
+    "lat": 35.3412177,
+    "lng": -89.8921004,
+    "phone": "(877) 754-4147",
+    "website": "https://www.worldtesting.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Field office of World Testing providing NDT services across Tennessee.",
+    "certifications": [],
+    "services": [
+      "NDT",
+      "Field inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:27",
+    "sentiment": null
+  }
+]

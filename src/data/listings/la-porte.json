@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "american-metal-testing-inc-la-porte",
+    "name": "American Metal Testing, Inc.",
+    "city": "la-porte",
+    "state": "IN",
+    "address": "",
+    "lat": 41.6105983,
+    "lng": -86.7225227,
+    "phone": "(219) 324-2381",
+    "website": "https://www.americanmetaltesting.com/indiana",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "NADCAP-accredited non-destructive metal testing services including visual, magnetic particle, fluorescent penetrant, and radiographic inspection for machine parts, metal castings in northern Indiana and surrounding areas.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:24",
+    "sentiment": null
+  }
+]

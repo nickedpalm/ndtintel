@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "analytical-answers-inc-woburn",
+    "name": "Analytical Answers, Inc.",
+    "city": "woburn",
+    "state": "MA",
+    "address": "4 Arrow Drive, Woburn, MA 01801",
+    "lat": 42.4951687,
+    "lng": -71.1409253,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides nondestructive testing (NDT) services in Massachusetts.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:04",
+    "sentiment": null
+  }
+]

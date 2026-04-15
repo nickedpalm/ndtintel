@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "mistras-cudahy",
+    "name": "MISTRAS",
+    "city": "cudahy",
+    "state": "CA",
+    "address": "",
+    "lat": 33.9620584,
+    "lng": -118.1835395,
+    "phone": "6391123289",
+    "website": "https://www.mistrasgroup.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "NDT laboratory offering full list of non-destructive testing services including magnetic particle testing, liquid penetrant testing, radiography, ultrasonic testing, macro etch, passivation, and water immersion testing",
+    "certifications": [],
+    "services": [
+      "Magnetic particle testing",
+      "Liquid penetrant testing",
+      "Radiography",
+      "Ultrasonic testing",
+      "Macro etch",
+      "Passivation",
+      "Water immersion testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:43",
+    "sentiment": null
+  }
+]

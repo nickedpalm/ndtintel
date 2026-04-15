@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "integrity-testlabs-llc-baltimore",
+    "name": "Integrity TestLabs, LLC",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2908816,
+    "lng": -76.610759,
+    "phone": "1776259936",
+    "website": "https://integritytestlabsllc.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Leading industrial NDT weld inspection company providing radiographic testing, magnetic particle testing, ultrasonic testing, visual testing, liquid penetrant testing, certified welding inspector services, and positive material identification. Utilizes advanced techniques for comprehensive non-destructive testing.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:33",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "braun-intertec-corporation-bloomington",
+    "name": "Braun Intertec Corporation",
+    "city": "bloomington",
+    "state": "MN",
+    "address": "",
+    "lat": 44.8322405,
+    "lng": -93.3204872,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Nondestructive Examination (NDE) group offering high-quality services for petrochemical, mining, power generation, pipeline, aerospace, automotive, manufacturing, fabrication, and construction industries across the upper Midwest.",
+    "certifications": [],
+    "services": [
+      "Ultrasonic testing",
+      "Radiographic testing",
+      "Magnetic particle testing",
+      "Penetrant testing",
+      "Visual testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:15",
+    "sentiment": null
+  }
+]

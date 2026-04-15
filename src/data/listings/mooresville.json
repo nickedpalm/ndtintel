@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "sonomatic-mooresville",
+    "name": "Sonomatic",
+    "city": "mooresville",
+    "state": "NC",
+    "address": "",
+    "lat": 35.5848596,
+    "lng": -80.8100724,
+    "phone": "1642561012",
+    "website": "https://sonomatic.com",
+    "email": "sales@sonomatic.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Advanced Non-Destructive Testing (NDT) and subsea inspection services for critical infrastructure in offshore and industrial sectors.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:12",
+    "sentiment": null
+  }
+]

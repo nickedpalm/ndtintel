@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "le-sueur-inc-le-sueur",
+    "name": "Le Sueur Inc.",
+    "city": "le-sueur",
+    "state": "MN",
+    "address": "",
+    "lat": 44.3771652,
+    "lng": -93.711443,
+    "phone": "4445535400",
+    "website": "https://www.lesueurinc.com/metallurgical-and-ndt-laboratories",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Metallurgical and NDT laboratories providing radiographic (X-ray) and liquid penetrant testing for detection of surface and internal casting defects. ISO 9001:2015 and ISO 14001:2015 certified.",
+    "certifications": [],
+    "services": [
+      "Radiographic testing",
+      "Liquid penetrant testing",
+      "Material evaluation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:15",
+    "sentiment": null
+  }
+]

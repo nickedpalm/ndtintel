@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "canyon-state-inspection-inc-tucson-facility-tucson",
+    "name": "Canyon State Inspection Inc. (Tucson Facility)",
+    "city": "Tucson",
+    "state": "AZ",
+    "address": "3625 E. Ajo Way, Tucson, AZ 85713",
+    "lat": 32.1778419,
+    "lng": -110.9678202,
+    "phone": "(520) 745-3672",
+    "website": "https://csindi.com",
+    "email": "chandler@csindi.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specialized NDT provider with over 30 years of industry experience, offering 24/7 service with highly trained technicians",
+    "certifications": [],
+    "services": [
+      "Non-destructive testing",
+      "All NDT needs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:00",
+    "sentiment": null
+  }
+]

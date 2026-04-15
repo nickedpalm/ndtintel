@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "easton-engineering-inspection-pllc-milwaukee",
+    "name": "Easton Engineering & Inspection PLLC",
+    "city": "Milwaukee",
+    "state": "NJ",
+    "address": "",
+    "lat": 40.9523344,
+    "lng": -74.2143438,
+    "phone": "1717163313",
+    "website": "http://www.eastonengineering.com",
+    "email": "%20info@eastonengineering.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides mechanical engineering and nondestructive examination (NDE) services to manufacturing and construction industries, with experience in oil, gas, power generation, petrochemical, and building construction.",
+    "certifications": [],
+    "services": [
+      "Nondestructive Examination (NDE)",
+      "Mechanical Engineering",
+      "Inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:56",
+    "sentiment": null
+  }
+]

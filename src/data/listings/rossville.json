@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "infrared-research-inc-rossville",
+    "name": "Infrared Research, Inc.",
+    "city": "rossville",
+    "state": "GA",
+    "address": "100 Park City Road, Rossville, GA 30741",
+    "lat": 34.9632783,
+    "lng": -85.2806377,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Service provider in nondestructive testing.",
+    "certifications": [],
+    "services": [
+      "Nondestructive Testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:48",
+    "sentiment": null
+  }
+]

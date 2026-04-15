@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "sub-source-inc-rockford",
+    "name": "Sub Source, Inc.",
+    "city": "rockford",
+    "state": "IL",
+    "address": "Not provided in search results",
+    "lat": 42.2713945,
+    "lng": -89.093966,
+    "phone": "Not provided in search results",
+    "website": "https://subsourceinc.com/services/nondestructive-testing-ndt/",
+    "email": "info@subsourceinc.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "NADCAP-accredited NDT lab specializing in liquid penetrant inspection (LPI), magnetic particle inspection (MPI), and Nital Etch services for aerospace, defense, agricultural, and automotive parts. Offers remote NDT services.",
+    "certifications": [],
+    "services": [
+      "Liquid penetrant inspection (LPI)",
+      "Magnetic particle inspection (MPI)",
+      "Nital Etch (Temper Etch)",
+      "Remote NDT services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:22",
+    "sentiment": null
+  }
+]

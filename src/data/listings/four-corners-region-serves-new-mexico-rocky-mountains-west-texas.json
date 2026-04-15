@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "premier-ndt-services-inc-four-corners-region-serves-new-mexico-rocky-mountains-west-texas",
+    "name": "Premier NDT Services, Inc.",
+    "city": "four-corners-region-serves-new-mexico-rocky-mountains-west-texas",
+    "state": "NM",
+    "address": "Not provided in search results",
+    "lat": 0,
+    "lng": 0,
+    "phone": "Not provided in search results",
+    "website": "https://www.premierndtservices.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full service non-destructive testing company specializing in inspection, testing, and engineering services for the energy industry. Employs registered professional engineers, certified inspectors, and technicians.",
+    "certifications": [],
+    "services": [
+      "Non-destructive testing",
+      "Materials evaluation",
+      "Piping inspection",
+      "Pressure vessel inspection",
+      "Tank inspection",
+      "Engineering services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:28:39",
+    "sentiment": null
+  }
+]

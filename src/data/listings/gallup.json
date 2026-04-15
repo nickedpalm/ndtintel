@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "genesis-environmental-solutions-gallup",
+    "name": "Genesis Environmental Solutions",
+    "city": "gallup",
+    "state": "NM",
+    "address": "Not provided in search results",
+    "lat": 35.5283506,
+    "lng": -108.743907,
+    "phone": "Not provided in search results",
+    "website": "https://www.genesisenviro.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specializes in aboveground and underground storage tank inspection and testing. Certified in API 653, API 1631, API 510, API 570, and Steel Tank Institute SP001 standards.",
+    "certifications": [],
+    "services": [
+      "Aboveground storage tank inspection",
+      "Underground storage tank inspection",
+      "Fuel tank testing",
+      "Oil tank testing",
+      "Chemical tank testing",
+      "Pressure vessel inspection",
+      "Piping inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:28:39",
+    "sentiment": null
+  }
+]

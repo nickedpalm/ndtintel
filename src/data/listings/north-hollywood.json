@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "pacific-magnetic-and-penetrant-co-north-hollywood",
+    "name": "Pacific Magnetic and Penetrant Co.",
+    "city": "north-hollywood",
+    "state": "CA",
+    "address": "",
+    "lat": 34.1649502,
+    "lng": -118.374752,
+    "phone": "",
+    "website": "https://pacificmagnetic.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "15,000 sq. ft. NDT and chemical processing facility serving the aerospace industry since 1978. Offers magnetic particle inspection and fluorescent penetrant inspection",
+    "certifications": [],
+    "services": [
+      "Magnetic particle inspection",
+      "Fluorescent penetrant inspection",
+      "Passivation",
+      "Pre-penetrant etch",
+      "Chemical cleaning",
+      "Mechanical cleaning",
+      "Passivity testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:43",
+    "sentiment": null
+  }
+]

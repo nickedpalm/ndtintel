@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "us-inspection-ndt-llc-wolverine",
+    "name": "U.S. Inspection & NDT, LLC",
+    "city": "wolverine",
+    "state": "MI",
+    "address": "",
+    "lat": 45.273346,
+    "lng": -84.604476,
+    "phone": "",
+    "website": "https://usindt.com/michigan-office/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides inspection management and non-destructive testing services for multiple industries.",
+    "certifications": [],
+    "services": [
+      "NDT",
+      "Inspection Management"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:31",
+    "sentiment": null
+  }
+]

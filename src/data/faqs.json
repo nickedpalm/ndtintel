@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How much does NDT inspection cost per hour or per project?",
+    "answer": "NDT inspection costs typically range from $150-400 per hour depending on the method used and inspector certification level. Ultrasonic and radiographic testing usually cost more than visual or magnetic particle inspection. Project-based pricing for routine inspections often starts around $1,500-3,000, but complex assessments requiring multiple methods or difficult access can reach $10,000+. Most firms provide free quotes after reviewing your equipment specifications and access conditions."
+  },
+  {
+    "question": "What certifications should an NDT inspector have?",
+    "answer": "Look for inspectors certified to ASNT SNT-TC-1A or ISO 9712 standards, which are industry-recognized credentials. Level II certification is standard for independent inspection work, while Level III inspectors can interpret results and write procedures. Many industries also require specific certifications\u2014ASME for pressure vessels, AWS for welding, or API for petroleum equipment. Always verify the inspector's certification matches your equipment type and applicable codes."
+  },
+  {
+    "question": "How long does a typical NDT inspection take?",
+    "answer": "A basic inspection of a single vessel or pipeline section typically takes 2-4 hours including setup and reporting. Large facilities with multiple assets may require 1-3 days depending on equipment quantity, accessibility, and methods used. Radiographic testing is slower due to safety protocols and film development, while ultrasonic testing is generally faster. Schedule extra time if surface preparation or access equipment like scaffolding is needed before testing can begin."
+  },
+  {
+    "question": "What NDT methods work best for detecting cracks in pressure vessels?",
+    "answer": "Ultrasonic testing and magnetic particle inspection are most effective for finding cracks in ferromagnetic pressure vessels. Ultrasonic provides depth information and works on thick walls, while magnetic particle excels at detecting surface and near-surface cracks. Liquid penetrant testing works on non-magnetic materials like stainless steel or aluminum. The specific method depends on your vessel material, wall thickness, suspected crack location, and whether the vessel can be taken out of service for surface preparation."
+  },
+  {
+    "question": "Do I need to shut down equipment for NDT inspection?",
+    "answer": "Many NDT methods can be performed while equipment is in service, but not all. Visual, ultrasonic thickness gauging, and some infrared thermography work on operating equipment. However, magnetic particle, liquid penetrant, and radiographic testing typically require shutdown and surface preparation. Methods requiring surface contact need clean, accessible areas free of coatings or insulation. Discuss your operational constraints upfront\u2014experienced firms can often design inspection plans that minimize downtime."
+  },
+  {
+    "question": "How often should industrial equipment undergo NDT inspection?",
+    "answer": "Inspection frequency depends on regulatory requirements, equipment criticality, and operating conditions. Pressure vessels under ASME typically require inspection every 3-5 years, though risk-based approaches may extend intervals. High-temperature or corrosive service environments often need annual assessments. Your insurance provider, regulatory agency (OSHA, EPA, state boiler inspector), or equipment manufacturer specifications will dictate minimum frequencies. Many facilities supplement required inspections with condition monitoring programs for critical assets."
+  },
+  {
+    "question": "What's the difference between Level II and Level III NDT inspectors?",
+    "answer": "Level II inspectors perform testing, interpret results within approved procedures, and prepare inspection reports\u2014they handle most routine facility inspections. Level III inspectors have broader authority to establish techniques, interpret codes and standards, and approve procedures. For standard compliance inspections, Level II certification is sufficient and more cost-effective. You need Level III involvement when developing custom inspection procedures, resolving complex or unusual findings, or when regulations specifically require their oversight."
+  },
+  {
+    "question": "Can NDT detect corrosion under insulation without removing it?",
+    "answer": "Some methods can screen for corrosion under insulation (CUI) without complete removal. Pulsed eddy current and guided wave ultrasonic testing can assess large areas through certain insulation types and weather jacketing. However, these methods have limitations and may miss localized damage. Radiography requires partial insulation removal for equipment positioning. Most comprehensive CUI programs combine screening methods with targeted insulation removal and direct inspection at highest-risk locations like supports and penetrations."
+  },
+  {
+    "question": "What surface preparation is required before NDT inspection?",
+    "answer": "Requirements vary significantly by method. Visual and ultrasonic thickness testing need only loose debris removal. Magnetic particle and liquid penetrant require clean, dry surfaces free of paint, rust, oil, and welding slag\u2014essentially bare metal. Radiographic testing needs clear access for equipment positioning but minimal surface prep. Excessive coating or corrosion affects result reliability regardless of method. Be prepared for additional costs if surfaces need grinding, blasting, or solvent cleaning before inspection can proceed."
+  },
+  {
+    "question": "How do I choose between ultrasonic and radiographic testing?",
+    "answer": "Ultrasonic testing is faster, doesn't require area evacuation, and provides immediate results, making it preferred for thickness measurements and crack detection in accessible locations. Radiographic testing creates permanent records, works well on complex geometries, and detects volumetric defects like porosity that ultrasonic might miss. Radiography costs more and requires safety zones that can disrupt operations. For routine thickness checks and accessible welds, ultrasonic is typically more practical. Use radiography when permanent documentation is required or geometry limits ultrasonic access."
+  },
+  {
+    "question": "Will NDT inspection damage or alter my equipment?",
+    "answer": "Properly performed NDT is completely non-destructive\u2014equipment integrity and function remain unchanged. Ultrasonic uses gel that wipes off, magnetic particle uses removable magnetic fields and washable particles, and radiography simply passes radiation through without contact. The only potential marks are from inspection documentation like paint or stickers indicating test locations. Surface preparation before some methods may remove coatings, which you'll need to repair afterward. This is why understanding surface prep requirements during quoting prevents surprises."
+  },
+  {
+    "question": "What should I include in an RFQ for NDT services?",
+    "answer": "Specify equipment types, quantities, materials of construction, and wall thicknesses. Include applicable codes (ASME, API, AWS), required inspection scope (full vessel vs. sample welds), and any access limitations or safety requirements. Mention if the equipment will be in service during inspection and what surface preparation you can provide. Clarify deliverable expectations\u2014do you need written reports, digital records, code compliance documentation? Detailed RFQs receive more accurate quotes and reduce change orders during the project."
+  }
+]

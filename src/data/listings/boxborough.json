@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "intertek-boxborough",
+    "name": "Intertek",
+    "city": "boxborough",
+    "state": "MA",
+    "address": "70 Codman Hill Road, Boxborough, MA 01719",
+    "lat": 42.4855381,
+    "lng": -71.5497614,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Total Quality Assurance provider offering testing, inspection, and certification services including nondestructive testing for products, processes, and systems.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:04",
+    "sentiment": null
+  }
+]

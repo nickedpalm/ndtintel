@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "predictive-technologies-inc-minneapolis",
+    "name": "Predictive Technologies Inc.",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "(507) 440-4052",
+    "website": "https://taepred.com/ndt-services/",
+    "email": "gregg.d.schwartz@taepred.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Comprehensive NDT and inspection services with certified technicians available 24/7.",
+    "certifications": [],
+    "services": [
+      "Non-destructive testing",
+      "Inspection services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:15",
+    "sentiment": null
+  }
+]

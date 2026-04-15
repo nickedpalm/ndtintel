@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "magnetec-inspection-bradley",
+    "name": "Magnetec Inspection",
+    "city": "bradley",
+    "state": "IL",
+    "address": "1159 East North St., Bradley, IL 60915",
+    "lat": 41.1481767,
+    "lng": -87.8447054,
+    "phone": "815-802-1363",
+    "website": "https://www.magnetecinspection.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "NDT non-destructive testing company specializing in eddy current testing (ECT), single tube vacuum testing, met-lab work, piping and nozzle inspection, tank floor inspection, and thermographic infrared services.",
+    "certifications": [],
+    "services": [
+      "Eddy Current Testing (ECT)",
+      "Single tube vacuum testing",
+      "Met-lab work",
+      "Custom ECT probe design and manufacture",
+      "Piping and nozzle inspection",
+      "Tank floor inspection",
+      "Thermographic infrared"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:22",
+    "sentiment": null
+  }
+]

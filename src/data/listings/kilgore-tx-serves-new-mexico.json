@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "marco-inspection-services-llc-kilgore-tx-serves-new-mexico",
+    "name": "Marco Inspection Services, LLC",
+    "city": "kilgore-tx-serves-new-mexico",
+    "state": "NM",
+    "address": "Not provided in search results",
+    "lat": 0,
+    "lng": 0,
+    "phone": "Not provided in search results",
+    "website": "Not provided in search results",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full NDT/NDE/CWI services provider serving Texas, Louisiana, Oklahoma, and New Mexico. Offers ultrasound (shearwave and conventional), RT, MT, PT, CWI services, digital drag-line inspection, and radiation safety training.",
+    "certifications": [],
+    "services": [
+      "Ultrasonic testing",
+      "Radiographic testing",
+      "Magnetic particle testing",
+      "Liquid penetrant testing",
+      "CWI services",
+      "Pipeline inspection",
+      "Welder requalification",
+      "Radiation safety training"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:28:39",
+    "sentiment": null
+  }
+]

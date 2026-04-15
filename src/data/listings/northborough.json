@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "matec-instrument-companies-inc-northborough",
+    "name": "Matec Instrument Companies, Inc",
+    "city": "northborough",
+    "state": "MA",
+    "address": "",
+    "lat": 42.3196015,
+    "lng": -71.6422408,
+    "phone": "1776036191",
+    "website": "http://www.matec.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Manufacturer and supplier of non-destructive testing (NDT) solutions through various divisions.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:04",
+    "sentiment": null
+  }
+]

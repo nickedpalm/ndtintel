@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "3-angles-inc-albany",
+    "name": "3 Angles, Inc.",
+    "city": "albany",
+    "state": "NY",
+    "address": "",
+    "lat": 42.6511674,
+    "lng": -73.754968,
+    "phone": "1665744948",
+    "website": "http://www.3anglesndt.com",
+    "email": "info@3anglesndt.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Service provider in specialized non-destructive testing, offering inspection, engineering, and consulting support, with expertise in turbine testing for power generation.",
+    "certifications": [],
+    "services": [
+      "Non Destructive Testing",
+      "Turbine Inspections",
+      "Engineering Consulting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:50",
+    "sentiment": null
+  }
+]

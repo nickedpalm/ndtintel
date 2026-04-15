@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "rndt-inc-johnstown",
+    "name": "RNDT, Inc.",
+    "city": "johnstown",
+    "state": "PA",
+    "address": "228 Maple Avenue, Johnstown, PA 15901",
+    "lat": 40.3321666,
+    "lng": -78.9048207,
+    "phone": "1538461538",
+    "website": "https://www.rndt.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "ISO-17025 accredited commercial testing laboratory providing nondestructive testing and weld inspection services including industrial radiography, PMI, liquid penetrant, magnetic particle, ultrasonic, and visual inspections.",
+    "certifications": [],
+    "services": [
+      "magnetic particle testing",
+      "liquid penetrant testing",
+      "industrial x-ray testing",
+      "ultrasonic testing",
+      "visual testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:30",
+    "sentiment": null
+  }
+]

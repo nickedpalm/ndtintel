@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "northwest-inspection-inc-kennewick",
+    "name": "NorthWest Inspection, Inc.",
+    "city": "kennewick",
+    "state": "WA",
+    "address": "",
+    "lat": 46.2087066,
+    "lng": -119.119919,
+    "phone": "509-783-2308",
+    "website": "https://www.northwestinspectioninc.com",
+    "email": "contact@northwestinspectioninc.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers complete NDE services including UT, PT, RT, MT, VT, PMI, UTT, FT, HT; travels across WA, ID, OR, MT.[4]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:10",
+    "sentiment": null
+  }
+]

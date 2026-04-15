@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "service-steel-aerospace-corporation-fife",
+    "name": "Service Steel Aerospace Corporation",
+    "city": "fife",
+    "state": "WA",
+    "address": "4609 70th Avenue E, Fife, WA 98424",
+    "lat": 47.2149819,
+    "lng": -122.3356303,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Distributor and service provider including nondestructive testing (NDT) for aerospace.[1]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:10",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "ece-global-wood-dale",
+    "name": "ECE Global",
+    "city": "wood-dale",
+    "state": "IL",
+    "address": "1555 Mittel Blvd., Suite I, Wood Dale, IL 60191",
+    "lat": 41.9633625,
+    "lng": -87.9789562,
+    "phone": "Not provided in search results",
+    "website": "Not provided in search results",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "ECE Global is an ECE Consulting, Inc. company formed in 2002, providing multitude of NDT services with geographical flexibility.",
+    "certifications": [],
+    "services": [
+      "Nondestructive testing services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:22",
+    "sentiment": null
+  }
+]

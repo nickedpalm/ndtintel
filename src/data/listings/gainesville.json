@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "energy-assurance-llc-gainesville",
+    "name": "Energy Assurance LLC",
+    "city": "gainesville",
+    "state": "GA",
+    "address": "2350 Centennial Drive, Gainesville, GA 30504",
+    "lat": 34.2599045,
+    "lng": -83.8676617,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Service provider in nondestructive testing.",
+    "certifications": [],
+    "services": [
+      "Nondestructive Testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:48",
+    "sentiment": null
+  }
+]

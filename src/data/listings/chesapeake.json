@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "scientific-technical-inc-chesapeake",
+    "name": "Scientific Technical, Inc.",
+    "city": "chesapeake",
+    "state": "VA",
+    "address": "804 Industrial Avenue, Chesapeake, VA 23324",
+    "lat": 36.826104,
+    "lng": -76.2750381,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Service provider for Nondestructive Testing (NDT) services.",
+    "certifications": [],
+    "services": [
+      "Nondestructive Testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:20",
+    "sentiment": null
+  }
+]

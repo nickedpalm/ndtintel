@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "lsp-technologies-inc-dublin",
+    "name": "LSP Technologies Inc.",
+    "city": "dublin",
+    "state": "OH",
+    "address": "",
+    "lat": 40.0996009,
+    "lng": -83.1135563,
+    "phone": "",
+    "website": "https://lsptechnologies.com/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides non-destructive testing and related inspection services in Dublin, OH.",
+    "certifications": [],
+    "services": [
+      "NDT",
+      "inspection technologies"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:39",
+    "sentiment": null
+  }
+]

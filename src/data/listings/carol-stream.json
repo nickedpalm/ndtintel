@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "testing-service-corporation-carol-stream",
+    "name": "Testing Service Corporation",
+    "city": "carol-stream",
+    "state": "IL",
+    "address": "457 E. Gundersen Drive, Carol Stream, IL 60188-2600",
+    "lat": 41.8938039,
+    "lng": -88.0975369,
+    "phone": "Not provided in search results",
+    "website": "https://www.tsccorp.com/construction-materials-testing.php",
+    "email": "info@tsccorp.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Construction materials field testing and engineering company providing concrete/cement strength inspection, soil field testing, steel and welding inspection, and asphalt testing. Maintains seasonal field staff of nearly 50 technicians with support from registered professional engineers and laboratories.",
+    "certifications": [],
+    "services": [
+      "Concrete/cement strength inspection",
+      "Soil field testing",
+      "Steel inspection",
+      "Welding inspection",
+      "Asphalt testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:22",
+    "sentiment": null
+  }
+]

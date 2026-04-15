@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "genesis-environmental-solutions-chicago",
+    "name": "Genesis Environmental Solutions",
+    "city": "Chicago",
+    "state": "IL",
+    "address": "Not provided in search results",
+    "lat": 41.8755616,
+    "lng": -87.6244212,
+    "phone": "Not provided in search results",
+    "website": "https://www.genesisenviro.com/ndt-nde/il",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service non-destructive testing and in-service inspections for storage tanks, pressurized vessels, and structural elements like piping. Specializes in aboveground storage tank (AST) inspection services including fuel, oil, sludge, water, and chemical tanks.",
+    "certifications": [
+      "American Petroleum Institute",
+      "Steel Tank Institute"
+    ],
+    "services": [
+      "Storage tank inspection",
+      "Pressurized vessel inspection",
+      "Piping inspection",
+      "Aboveground storage tank (AST) inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:22",
+    "sentiment": null
+  },
+  {
+    "slug": "magnetic-inspection-lab-inc-chicago",
+    "name": "Magnetic Inspection Lab, Inc.",
+    "city": "Chicago",
+    "state": "IL",
+    "address": "Not provided in search results",
+    "lat": 41.8755616,
+    "lng": -87.6244212,
+    "phone": "Not provided in search results",
+    "website": "https://www.milinc.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Precision metal finishing, coating, and non-destructive testing services backed by 80 years of experience and extensive approvals.",
+    "certifications": [],
+    "services": [
+      "Precision metal finishing",
+      "Coating services",
+      "Non-destructive testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:22",
+    "sentiment": null
+  }
+]

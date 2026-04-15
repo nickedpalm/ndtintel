@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "tuv-rheinland-of-north-america-littleton",
+    "name": "TUV Rheinland of North America",
+    "city": "littleton",
+    "state": "MA",
+    "address": "295 Foster St., Suite 100, Littleton, MA 01460",
+    "lat": 42.5375917,
+    "lng": -71.5120096,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Global provider of inspection, testing, product testing, field service inspection, material testing, certification, and compliance services including nondestructive testing.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:04",
+    "sentiment": null
+  }
+]

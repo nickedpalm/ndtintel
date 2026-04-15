@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "testing-engineers-san-leandro",
+    "name": "Testing Engineers",
+    "city": "san-leandro",
+    "state": "CA",
+    "address": "2811 Teagarden St., San Leandro, CA 94577",
+    "lat": 37.7052383,
+    "lng": -122.1578826,
+    "phone": "(510) 835-3142",
+    "website": "https://www.testing-engineers.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "NDT services provider in the Bay Area combining dye-penetrant, mag-particle, and ultrasonic testing. Serves manufacturers for quality control on large steel fabrications and critical welded joints",
+    "certifications": [],
+    "services": [
+      "Dye-penetrant testing",
+      "Magnetic particle testing",
+      "Ultrasonic testing",
+      "Field inspection",
+      "Laboratory services",
+      "Consulting",
+      "Forensics"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:43",
+    "sentiment": null
+  }
+]

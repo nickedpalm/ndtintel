@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "nd-testing-inc-fontana",
+    "name": "ND Testing, Inc.",
+    "city": "fontana",
+    "state": "CA",
+    "address": "11473 Pacific Ave., Fontana, CA 92337",
+    "lat": 34.0456222,
+    "lng": -117.5185033,
+    "phone": "(909) 988-4054",
+    "website": "https://www.ndtesting.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "NDT inspection and testing services provider",
+    "certifications": [],
+    "services": [
+      "Non-destructive testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:43",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "element-materials-technology-huntington-beach",
+    "name": "Element Materials Technology",
+    "city": "huntington-beach",
+    "state": "CA",
+    "address": "15062 Bolsa Chica, Huntington Beach, CA 92649-1023",
+    "lat": 33.743569,
+    "lng": -118.0411476,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Global provider of testing, inspection, and certification services for products, materials, and technologies in advanced industrial supply chains",
+    "certifications": [],
+    "services": [
+      "Testing",
+      "Inspection",
+      "Certification"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:43",
+    "sentiment": null
+  }
+]

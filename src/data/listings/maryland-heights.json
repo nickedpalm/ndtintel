@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "quality-testing-services-inc-maryland-heights",
+    "name": "Quality Testing Services, Inc.",
+    "city": "maryland-heights",
+    "state": "MO",
+    "address": "2305 Millpark Drive, Maryland Heights, MO 63043",
+    "lat": 38.6990609,
+    "lng": -90.4096018,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Nondestructive testing service provider in Maryland Heights, Missouri.",
+    "certifications": [],
+    "services": [
+      "Nondestructive testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:41",
+    "sentiment": null
+  }
+]

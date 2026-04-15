@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "east-coast-industries-inc-edison",
+    "name": "East Coast Industries, Inc.",
+    "city": "edison",
+    "state": "NJ",
+    "address": "136 Main Street PO Box 344, Edison, NJ 08817",
+    "lat": 40.5005351,
+    "lng": -74.3983939,
+    "phone": "",
+    "website": "https://www.eci-ndt.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides advanced NDT services for commercial properties and industrial applications in New Jersey.",
+    "certifications": [],
+    "services": [
+      "Non-Destructive Testing (NDT)",
+      "Weld Inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:56",
+    "sentiment": null
+  }
+]

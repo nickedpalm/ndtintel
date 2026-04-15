@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "northwoods-ndt-upper-peninsula",
+    "name": "Northwoods NDT",
+    "city": "upper-peninsula",
+    "state": "MI",
+    "address": "",
+    "lat": 46.5436104,
+    "lng": -87.3962884,
+    "phone": "(906) 282-9727",
+    "website": "https://northwoods-ndt.com",
+    "email": "N.Hanson@Northwoods-NDT.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers affordable, reliable NDT inspection services to Michigan's Upper Peninsula and Wisconsin, including ASNT Level 3 consulting.",
+    "certifications": [],
+    "services": [
+      "NDT Inspections",
+      "ASNT Level 3 Consulting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:31",
+    "sentiment": null
+  }
+]

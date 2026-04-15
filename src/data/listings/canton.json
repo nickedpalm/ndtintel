@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "spective-technical-services-canton",
+    "name": "Spective Technical Services",
+    "city": "canton",
+    "state": "OH",
+    "address": "1953 Sherrick Drive SE, Canton, OH 44707",
+    "lat": 40.782086,
+    "lng": -81.353428,
+    "phone": "1776260157",
+    "website": "https://spectivetechnical.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Premier provider of inspection, non-destructive testing (NDT), and heat treatment services across North America, with a location in Canton, OH.",
+    "certifications": [],
+    "services": [
+      "NDT",
+      "inspection",
+      "heat treatment",
+      "onshore/offshore evaluation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:39",
+    "sentiment": null
+  }
+]

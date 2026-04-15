@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "frac-ndt-barnesville",
+    "name": "FRAC NDT",
+    "city": "barnesville",
+    "state": "OH",
+    "address": "37445 Urban Huff Rd, Barnesville, OH 43713",
+    "lat": 39.9881261,
+    "lng": -81.1764961,
+    "phone": "740-425-4225",
+    "website": "https://www.fracndt.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides inspection, repair, and certification services including NDT for FRAC, flowback, sand separation, well test, and flow iron equipment, with an NDT office in Barnesville, OH.",
+    "certifications": [],
+    "services": [
+      "ultrasonic testing",
+      "magnetic particle testing",
+      "liquid dye penetrant",
+      "visual inspection",
+      "weld inspection",
+      "hydrostatic testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:39",
+    "sentiment": null
+  }
+]

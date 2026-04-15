@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "liberty-inspection-company-inc-simi-valley",
+    "name": "Liberty Inspection Company, Inc.",
+    "city": "simi-valley",
+    "state": "CA",
+    "address": "67 West Easy Street #109, Simi Valley, CA 93065",
+    "lat": 34.2677404,
+    "lng": -118.7538071,
+    "phone": "",
+    "website": "https://libertyinspection.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Independent full-service NDT laboratory in business for over 25 years. Works with major aircraft companies, petro-chemical and nuclear industries. NADCAP approved for both NDT and chemical processing",
+    "certifications": [],
+    "services": [
+      "Radiographic/X-ray inspection",
+      "Liquid penetrant inspection",
+      "Visual dye penetrant",
+      "Magnetic particle inspection",
+      "Visual inspection",
+      "Passivation",
+      "Level III consulting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:43",
+    "sentiment": null
+  }
+]

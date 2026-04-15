@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "nts-chesapeake-belcamp",
+    "name": "NTS Chesapeake",
+    "city": "belcamp",
+    "state": "MD",
+    "address": "4603B Compass Point Road, Belcamp, MD 21017",
+    "lat": 39.4686229,
+    "lng": -76.2349083,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Service provider for nondestructive testing.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:33",
+    "sentiment": null
+  }
+]

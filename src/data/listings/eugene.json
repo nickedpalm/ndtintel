@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "emi-integrity-services-inc-eugene",
+    "name": "EMI Integrity Services, Inc.",
+    "city": "eugene",
+    "state": "OR",
+    "address": "Eugene, Oregon 97402",
+    "lat": 44.0505054,
+    "lng": -123.0950506,
+    "phone": "541.653.9753",
+    "website": "https://emi-ndt.com",
+    "email": "info@emi-ndt.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Provides mechanical integrity and non-destructive testing services with over 25 years of experience.",
+    "certifications": [],
+    "services": [
+      "Mechanical integrity",
+      "Non-destructive testing",
+      "Inspection programs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:46",
+    "sentiment": null
+  }
+]

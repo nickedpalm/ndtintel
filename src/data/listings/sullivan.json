@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "sullivan-precision-metal-finishing-sullivan",
+    "name": "Sullivan Precision Metal Finishing",
+    "city": "sullivan",
+    "state": "MO",
+    "address": "995 North Service Road West, Sullivan, MO 63080",
+    "lat": 38.2389482,
+    "lng": -91.1438428,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers nondestructive testing services in Sullivan, Missouri.",
+    "certifications": [],
+    "services": [
+      "Nondestructive testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:41",
+    "sentiment": null
+  }
+]

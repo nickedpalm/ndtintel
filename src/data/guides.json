@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "ndt-firm-vetting-guide",
+    "title": "NDT Firm Vetting Guide",
+    "subtitle": "Ensure your NDT provider meets critical compliance and safety standards.",
+    "description": "Facility managers need confidence their NDT vendor has qualified inspectors and proven processes. This guide reveals the vetting criteria that separate compliant providers from cut-rate operations\u2014protecting your assets and regulatory standing.",
+    "bullets": [
+      "Verify ASNT Level III certification status and inspection scope limits",
+      "Identify red flags: unlicensed inspectors, outdated equipment, missing documentation",
+      "Compare pricing models: hourly vs. project rates and hidden mobilization costs",
+      "Audit provider credentials against your industry's specific NDE requirements"
+    ],
+    "pdfUrl": "/guides/pdf/ndt-firm-vetting-guide.pdf",
+    "category": "Vetting"
+  },
+  {
+    "slug": "ndt-inspection-planning-checklist",
+    "title": "NDT Inspection Planning Checklist",
+    "subtitle": "Ensure compliance and catch failures before they cost you.",
+    "description": "Master the critical steps for planning NDT inspections at your facility. This checklist helps you coordinate with ASNT Level III technicians, schedule efficiently, and document findings that satisfy regulatory requirements.",
+    "bullets": [
+      "Pre-inspection coordination checklist for ASNT Level III scheduling",
+      "Equipment prep and access requirements by inspection method",
+      "Documentation framework that satisfies ASME and API standards",
+      "Cost-avoidance triggers: when to inspect high-risk assets first"
+    ],
+    "pdfUrl": "/guides/pdf/ndt-inspection-planning-checklist.pdf",
+    "category": "How-To"
+  },
+  {
+    "slug": "ndt-inspection-rate-guide-2026",
+    "title": "NDT Inspection Rate Guide 2026",
+    "subtitle": "Benchmark 2026 NDT service costs against industry standards",
+    "description": "Get current pricing data for ultrasonic testing, radiography, and eddy current inspection. Compare rates by service type and ASNT certification level to budget accurately and negotiate vendor contracts.",
+    "bullets": [
+      "ASNT Level III hourly rates across major inspection categories",
+      "Regional price variations and equipment mobilization cost ranges",
+      "Certification-level pricing tiers and travel surcharge benchmarks",
+      "2026 cost trends for UT, RT, and eddy current services"
+    ],
+    "pdfUrl": "/guides/pdf/ndt-inspection-rate-guide-2026.pdf",
+    "category": "Pricing"
+  }
+]

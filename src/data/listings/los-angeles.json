@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "industrial-access-inc-los-angeles",
+    "name": "Industrial Access, Inc.",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "1055 W. 7th St., 33rd Floor, Los Angeles, CA 90017",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "(213) 266-7123",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Rope access professionals offering NDT non-destructive testing services for plants, factories, and facilities throughout the Greater Los Angeles area",
+    "certifications": [],
+    "services": [
+      "Non-destructive testing",
+      "Rope access services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:43",
+    "sentiment": null
+  }
+]

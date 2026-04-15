@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "la-x-ray-sun-valley",
+    "name": "L.A. X-Ray",
+    "city": "sun-valley",
+    "state": "CA",
+    "address": "",
+    "lat": 34.2204227,
+    "lng": -118.3878945,
+    "phone": "818-504-6708",
+    "website": "https://lax-ray.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service NDT and inspection facility offering inhouse and mobile services. NADCAP approved NDT facility and FAA Certified Repair Station. Serves aerospace, structural inspection, helicopter blades, airframes, solar panels, and space arrays",
+    "certifications": [],
+    "services": [
+      "Type II Ultrasonics",
+      "Eddy Current",
+      "Structural inspection",
+      "Helicopter blade inspection",
+      "Airframe inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:43",
+    "sentiment": null
+  }
+]

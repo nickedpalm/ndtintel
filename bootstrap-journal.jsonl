@@ -1,0 +1,29 @@
+{"ts": "2026-04-15T12:19:53+00:00", "step": "local.scaffold", "phase": 1, "action": "complete", "result": "created", "duration_ms": 6466, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/vertical.json"}
+{"ts": "2026-04-15T12:19:59+00:00", "step": "local.colors", "phase": 1, "action": "complete", "result": "linked", "duration_ms": 0, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/colors.json"}
+{"ts": "2026-04-15T12:19:59+00:00", "step": "local.logos", "phase": 1, "action": "complete", "result": "created", "duration_ms": 3, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/public"}
+{"ts": "2026-04-15T12:20:08+00:00", "step": "content.lead_magnets", "phase": 1, "action": "complete", "result": "created", "duration_ms": 9100, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/src/data/guides.json"}
+{"ts": "2026-04-15T12:20:42+00:00", "step": "content.lead_magnets", "phase": 1, "action": "complete", "result": "created", "duration_ms": 8623, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/src/data/guides.json"}
+{"ts": "2026-04-15T12:21:03+00:00", "step": "cf.pages_project", "phase": 2, "action": "complete", "result": "failed", "duration_ms": 2137, "error": "CF API error on POST /accounts/b6bb6e004af5365ed33acf808713aae3/pages/projects: [{'code': 8000002, 'message': 'A project with this name already exists. Choose a different project name.'}]"}
+{"ts": "2026-04-15T12:21:05+00:00", "step": "cf.d1_db", "phase": 2, "action": "complete", "result": "created", "duration_ms": 1218, "resource_id": "4b8b65b7-130c-4733-93a0-656e199ab633"}
+{"ts": "2026-04-15T12:21:06+00:00", "step": "cf.r2_bucket", "phase": 2, "action": "complete", "result": "created", "duration_ms": 1326, "resource_id": "ndtintel-photos"}
+{"ts": "2026-04-15T12:21:07+00:00", "step": "cf.dns_records", "phase": 2, "action": "complete", "result": "linked", "duration_ms": 430, "resource_id": "5c6c7ec4b0c55994aa935a4172879076"}
+{"ts": "2026-04-15T12:21:08+00:00", "step": "cf.email_routing", "phase": 2, "action": "complete", "result": "linked", "duration_ms": 530, "resource_id": "ade410f445729aaf5d8254df522cd5ad"}
+{"ts": "2026-04-15T12:21:09+00:00", "step": "github.repo", "phase": 2, "action": "complete", "result": "linked", "duration_ms": 614, "resource_id": "nickedpalm/ndtintel"}
+{"ts": "2026-04-15T12:21:10+00:00", "step": "cf.turnstile", "phase": 3, "action": "complete", "result": "created", "duration_ms": 649, "resource_id": "0x4AAAAAAC99K-Vj5Ol7Csnd"}
+{"ts": "2026-04-15T12:21:11+00:00", "step": "gsc.verify", "phase": 3, "action": "complete", "result": "linked", "duration_ms": 988, "resource_id": "df8533f34c0d9b7b9789313005d03c02"}
+{"ts": "2026-04-15T12:21:13+00:00", "step": "ses.domain_verify", "phase": 3, "action": "complete", "result": "linked", "duration_ms": 1160, "resource_id": "ndtintel.com"}
+{"ts": "2026-04-15T12:21:14+00:00", "step": "ga4.property", "phase": 3, "action": "complete", "result": "linked", "duration_ms": 783, "resource_id": "G-M9537MJRPZ"}
+{"ts": "2026-04-15T12:22:30+00:00", "step": "cf.pages_project", "phase": 2, "action": "complete", "result": "failed", "duration_ms": 386, "error": "CF API error listing pages projects: [{'code': 8000024, 'message': 'Invalid list options provided. Review the `page` or `per_page` parameter.'}]"}
+{"ts": "2026-04-15T12:23:04+00:00", "step": "cf.pages_project", "phase": 2, "action": "complete", "result": "linked", "duration_ms": 2913, "resource_id": "ndtintel"}
+{"ts": "2026-04-15T12:24:44+00:00", "step": "stripe.sync", "phase": 4, "action": "complete", "result": "created", "duration_ms": 7335, "resource_id": "prod_UL8mJjk1UGyEZg"}
+{"ts": "2026-04-15T12:24:44+00:00", "step": "stripe.webhook", "phase": 4, "action": "complete", "result": "created", "duration_ms": 556, "resource_id": "we_1TMSUqCIgRyRDQ2PDyUwd06w"}
+{"ts": "2026-04-15T12:24:46+00:00", "step": "listmonk.api_user", "phase": 4, "action": "complete", "result": "created", "duration_ms": 629, "resource_id": "ndtintel-api"}
+{"ts": "2026-04-15T12:24:46+00:00", "step": "listmonk.list", "phase": 4, "action": "complete", "result": "created", "duration_ms": 276, "resource_id": "57"}
+{"ts": "2026-04-15T12:24:47+00:00", "step": "listmonk.templates", "phase": 4, "action": "complete", "result": "created", "duration_ms": 227, "resource_id": "15,16,17"}
+{"ts": "2026-04-15T12:24:49+00:00", "step": "cf.env_vars", "phase": 4, "action": "complete", "result": "created", "duration_ms": 1772, "resource_id": "ndtintel"}
+{"ts": "2026-04-15T12:25:06+00:00", "step": "d1.migrations", "phase": 4, "action": "complete", "result": "created", "duration_ms": 16525, "resource_id": "directory_ndtintel"}
+{"ts": "2026-04-15T12:28:44+00:00", "step": "content.scrape", "phase": 1, "action": "complete", "result": "created", "duration_ms": 257211, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/pipeline.db"}
+{"ts": "2026-04-15T13:36:45+00:00", "step": "content.enrich", "phase": 1, "action": "complete", "result": "created", "duration_ms": 894388, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/src/data/listings"}
+{"ts": "2026-04-15T14:05:17+00:00", "step": "content.generate", "phase": 1, "action": "complete", "result": "created", "duration_ms": 1699510, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/src/content"}
+{"ts": "2026-04-15T14:29:25+00:00", "step": "content.faqs", "phase": 1, "action": "complete", "result": "created", "duration_ms": 47223, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/src/data/faqs.json"}
+{"ts": "2026-04-15T14:29:26+00:00", "step": "content.interlink", "phase": 1, "action": "complete", "result": "created", "duration_ms": 1202, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/.interlink-stamp"}

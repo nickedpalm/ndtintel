@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "afco-nde-inspection-services-clinton",
+    "name": "AFCO NDE Inspection Services",
+    "city": "clinton",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1034126,
+    "lng": -84.1318632,
+    "phone": "1093186728",
+    "website": "https://afconde.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Consulting and nondestructive testing firm providing NDT services, Process Safety Management, RT mobile labs, and quality assurance for East Tennessee.",
+    "certifications": [],
+    "services": [
+      "NDT inspections",
+      "Radiography",
+      "Process Safety Management"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:27",
+    "sentiment": null
+  }
+]

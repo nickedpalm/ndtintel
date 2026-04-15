@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "integrity-testing-inspection-iti-owensboro",
+    "name": "Integrity Testing & Inspection (ITI)",
+    "city": "owensboro",
+    "state": "KY",
+    "address": "2231 North Lowell St., Suite D4, Owensboro, KY 42303",
+    "lat": 37.7742152,
+    "lng": -87.1133304,
+    "phone": "(270) 689-9980",
+    "website": "https://itilabs.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Veteran-owned business providing comprehensive non-destructive testing (NDT) services to evaluate integrity and reliability of materials, welds, and components without damage, ensuring compliance with codes and standards.",
+    "certifications": [],
+    "services": [
+      "Non-destructive testing of materials and welds",
+      "Component integrity evaluation",
+      "Code compliance inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:28:12",
+    "sentiment": null
+  }
+]

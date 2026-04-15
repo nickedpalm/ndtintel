@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "terracon-consulting-engineers-ashburn",
+    "name": "Terracon Consulting Engineers",
+    "city": "ashburn",
+    "state": "DC",
+    "address": "",
+    "lat": 0,
+    "lng": 0,
+    "phone": "",
+    "website": "https://www.terracon.com/offices/dc-metro-west/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers Structural Steel and Non-Destructive Testing (NDT) Inspections from their DC Metro West office serving the Mid-Atlantic region.",
+    "certifications": [],
+    "services": [
+      "Structural Steel and Non-Destructive Testing (NDT) Inspections",
+      "Materials Laboratory Testing",
+      "Special Inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:28:44",
+    "sentiment": null
+  }
+]

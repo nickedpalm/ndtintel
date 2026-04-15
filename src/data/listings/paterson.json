@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "aerotech-processing-solutions-paterson",
+    "name": "Aerotech Processing Solutions",
+    "city": "paterson",
+    "state": "NJ",
+    "address": "57 Wood Street, Paterson, NJ 07524",
+    "lat": 40.932081,
+    "lng": -74.16408,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provider of nondestructive testing services.",
+    "certifications": [],
+    "services": [
+      "Nondestructive Testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:56",
+    "sentiment": null
+  }
+]

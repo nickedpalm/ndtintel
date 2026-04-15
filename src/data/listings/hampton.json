@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "advex-corporation-hampton",
+    "name": "Advex Corporation",
+    "city": "hampton",
+    "state": "VA",
+    "address": "41 Research Drive, Hampton, VA 23666",
+    "lat": 37.0869373,
+    "lng": -76.39235,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Service provider for Nondestructive Testing (NDT) services.",
+    "certifications": [],
+    "services": [
+      "Nondestructive Testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:20",
+    "sentiment": null
+  }
+]

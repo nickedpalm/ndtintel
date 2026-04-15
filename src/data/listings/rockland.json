@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "baker-testing-services-inc-rockland",
+    "name": "Baker Testing Services, Inc.",
+    "city": "rockland",
+    "state": "MA",
+    "address": "22 Reservoir Park Drive, Unit 1, Rockland, MA 02370",
+    "lat": 42.1306563,
+    "lng": -70.9161551,
+    "phone": "4980392156",
+    "website": "http://bakertesting.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Independent non-destructive testing (NDT) laboratory offering consulting, analysis, field testing, and laboratory testing for structural reliability and in-service quality inspection across industries like power generation, oil and gas, and manufacturing.",
+    "certifications": [],
+    "services": [
+      "Ultrasonic Testing",
+      "Magnetic Particle Testing",
+      "Field Testing",
+      "Laboratory Testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:04",
+    "sentiment": null
+  }
+]

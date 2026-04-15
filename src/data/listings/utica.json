@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "utter-precision-inc-utica",
+    "name": "Utter Precision, Inc.",
+    "city": "utica",
+    "state": "NE",
+    "address": "",
+    "lat": 40.8950274,
+    "lng": -97.3447128,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Distributor and service provider for nondestructive testing (NDT) related products and services.",
+    "certifications": [],
+    "services": [
+      "NDT services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:28:24",
+    "sentiment": null
+  }
+]

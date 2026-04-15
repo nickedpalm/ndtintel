@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "integrity-testlabs-llc-newark",
+    "name": "Integrity TestLabs, LLC",
+    "city": "newark",
+    "state": "NJ",
+    "address": "",
+    "lat": 40.735657,
+    "lng": -74.1723667,
+    "phone": "1776259937",
+    "website": "https://integritytestlabsllc.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Industrial NDT weld inspection company providing comprehensive non-destructive testing services including radiographic testing, magnetic particle testing, ultrasonic testing, visual testing, liquid penetrant testing, and certified welding inspections.",
+    "certifications": [],
+    "services": [
+      "Radiographic Testing (RT)",
+      "Magnetic Particle Testing (MT)",
+      "Ultrasonic Testing (UT)",
+      "Visual Testing (VT)",
+      "Liquid Penetrant Testing (PT)"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:56",
+    "sentiment": null
+  }
+]

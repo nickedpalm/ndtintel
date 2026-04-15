@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "consolidated-inspection-inc-mount-olive",
+    "name": "Consolidated Inspection, Inc.",
+    "city": "mount-olive",
+    "state": "NC",
+    "address": "PO Box 450, Mount Olive, NC 28365-0450",
+    "lat": 35.1965532,
+    "lng": -78.0663788,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provider of nondestructive testing services.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:12",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "hurley-associates-inc-lutherville-timonium",
+    "name": "Hurley & Associates, Inc.",
+    "city": "lutherville-timonium",
+    "state": "MD",
+    "address": "520 Kinsale Rd., Lutherville Timonium, MD 21093",
+    "lat": 39.4293909,
+    "lng": -76.6223596,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Nondestructive testing services provider specializing in various NDT methods.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:33",
+    "sentiment": null
+  }
+]

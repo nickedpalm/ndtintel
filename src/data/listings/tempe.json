@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "applied-technical-services-phoenix-az-pnl-tempe",
+    "name": "Applied Technical Services (Phoenix, AZ \u2014 PNL)",
+    "city": "tempe",
+    "state": "AZ",
+    "address": "941 South Park Lane, Tempe, AZ 85281",
+    "lat": 33.4200199,
+    "lng": -111.9745509,
+    "phone": "(888) 287-5227",
+    "website": "https://atslab.com/locations/phoenix-az-pnl/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Consulting, inspection, and testing services provider",
+    "certifications": [],
+    "services": [
+      "Consulting",
+      "Inspection",
+      "Testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:00",
+    "sentiment": null
+  }
+]

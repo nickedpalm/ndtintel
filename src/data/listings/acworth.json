@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "mistras-group-acworth",
+    "name": "MISTRAS Group",
+    "city": "acworth",
+    "state": "GA",
+    "address": "",
+    "lat": 34.0659329,
+    "lng": -84.6768796,
+    "phone": "6391123289",
+    "website": "https://www.mistrasgroup.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides high-quality traditional and advanced NDT, heat treatment solutions, in-house laboratory and field services with quick turnarounds.",
+    "certifications": [],
+    "services": [
+      "Traditional NDT",
+      "Advanced NDT",
+      "Heat Treating",
+      "QA/QC"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:48",
+    "sentiment": null
+  }
+]

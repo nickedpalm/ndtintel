@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "mistras-group-monroe",
+    "name": "MISTRAS Group",
+    "city": "monroe",
+    "state": "NC",
+    "address": "",
+    "lat": 34.9854275,
+    "lng": -80.5495112,
+    "phone": "6391123289",
+    "website": "https://www.mistrasgroup.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service NDT provider with in-house and field services including API 510, 570, 653, MT, PT, PMI, RT/CR, UT/PAUT, and VT.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:12",
+    "sentiment": null
+  }
+]

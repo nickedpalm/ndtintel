@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "american-engineering-testing-aet-saint-paul",
+    "name": "American Engineering Testing (AET)",
+    "city": "saint-paul",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9497487,
+    "lng": -93.0931028,
+    "phone": "1774372775",
+    "website": "https://www.teamaet.com/services/nondestructive-testing/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full range of NDT methods including ultrasonic, radiographic, magnetic particle, penetrant, and visual testing for welds, bolts, castings, plates, forgings, and concrete in manufacturing, refineries, chemical plants, piping, structural steel, bridges, defense, and fall-protection industries. Certified Weld Inspector services per ASNT-TC-1A and various standards.",
+    "certifications": [],
+    "services": [
+      "Ultrasonic testing",
+      "Radiographic testing",
+      "Magnetic particle testing",
+      "Penetrant testing",
+      "Visual testing",
+      "Certified Weld Inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:15",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "midwest-service-center-llc-hobart",
+    "name": "Midwest Service Center LLC",
+    "city": "hobart",
+    "state": "IN",
+    "address": "408 S. Shelby Street, Hobart, IN 46342",
+    "lat": 41.5314807,
+    "lng": -87.2356541,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Nondestructive testing services provider in Indiana.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:24",
+    "sentiment": null
+  }
+]

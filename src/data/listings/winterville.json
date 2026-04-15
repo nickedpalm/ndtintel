@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "roberts-company-the-winterville",
+    "name": "Roberts Company (The)",
+    "city": "winterville",
+    "state": "NC",
+    "address": "133 Forlines Road, Winterville, NC 28590",
+    "lat": 35.5356037,
+    "lng": -77.4083512,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provider of nondestructive testing services.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:12",
+    "sentiment": null
+  }
+]

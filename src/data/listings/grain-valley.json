@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "ken-wilcox-associates-inc-grain-valley",
+    "name": "Ken Wilcox Associates, Inc.",
+    "city": "grain-valley",
+    "state": "MO",
+    "address": "1125 Valley Ridge Drive, Grain Valley, MO 64029",
+    "lat": 39.0234435,
+    "lng": -94.2059784,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Manufacturer and service provider including nondestructive testing in Grain Valley, Missouri.",
+    "certifications": [],
+    "services": [
+      "Nondestructive testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:41",
+    "sentiment": null
+  }
+]

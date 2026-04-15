@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "auxiliary-systems-inc-norfolk",
+    "name": "Auxiliary Systems Inc.",
+    "city": "norfolk",
+    "state": "VA",
+    "address": "215 East 25th Street, Norfolk, VA",
+    "lat": 36.8699036,
+    "lng": -76.2827797,
+    "phone": "757-623-5674",
+    "website": "https://auxsysinc.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers Non-Destructive Testing services.",
+    "certifications": [],
+    "services": [
+      "Non-Destructive Testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:20",
+    "sentiment": null
+  }
+]

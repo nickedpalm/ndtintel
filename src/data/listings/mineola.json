@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "future-tech-consultants-of-new-york-inc-mineola",
+    "name": "Future Tech Consultants of New York, Inc.",
+    "city": "mineola",
+    "state": "NY",
+    "address": "",
+    "lat": 40.7492678,
+    "lng": -73.6406845,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "A2LA accredited special inspections agency headquartered in Mineola, New York.",
+    "certifications": [],
+    "services": [
+      "Special Inspections",
+      "NDT"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:24:50",
+    "sentiment": null
+  }
+]

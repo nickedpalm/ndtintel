@@ -1,0 +1,200 @@
+{
+  "name": "NDT Inspection Firms",
+  "brandName": "NDTIntel",
+  "slug": "ndtintel",
+  "domain": "ndtintel.com",
+  "siteUrl": "https://ndtintel.com",
+  "tagline": "Find certified NDT inspection firms for your facility",
+  "description": "The most comprehensive directory of non-destructive testing firms serving oil & gas, aerospace, manufacturing, power generation, and infrastructure across the United States.",
+  "jobValue": "$5,000-50,000+ per project",
+  "industry": "industrial",
+  "primaryKeyword": "NDT inspection firm",
+  "secondaryKeywords": [
+    "non-destructive testing company",
+    "ultrasonic testing services",
+    "radiographic testing inspection",
+    "ASNT certified inspector",
+    "pipeline integrity inspection",
+    "pressure vessel inspection",
+    "weld inspection services"
+  ],
+  "certifications": [
+    "ASNT Level III (American Society for Nondestructive Testing)",
+    "ISO 9712 Personnel Certification",
+    "ASME Section V (Boiler & Pressure Vessel Code)",
+    "NADCAP (Aerospace Quality)",
+    "ISO 9001 Quality Management"
+  ],
+  "extraFields": [],
+  "cityPagePromptContext": "Non-destructive testing (NDT) firms inspect industrial assets for defects without damaging them. Methods include ultrasonic testing (UT), radiographic testing (RT), magnetic particle (MT), liquid penetrant (PT), eddy current (ET), and visual testing (VT). Customers are facility managers, plant engineers, QA managers, and integrity engineers in oil & gas, aerospace, manufacturing, power generation, and infrastructure. Inspectors are certified to ASNT Level I/II/III or ISO 9712. Rates typically $150-$500/hr per technician; project totals $5,000-$50,000+ depending on scope and access requirements.",
+  "contactEmail": "contact@ndtintel.com",
+  "buyerPersona": "facility managers",
+  "servicePhrase": "non-destructive testing services",
+  "primaryCredential": "ASNT Level III certification",
+  "buyerSearchContext": "when planning an NDT inspection project",
+  "editorialAuthor": {
+    "name": "Nick Palmer",
+    "title": "Founder & Lead Researcher",
+    "bio": "After years coordinating NDT inspections across plants and pipelines, Nick built this directory to help facility managers find certified inspection firms without cold-calling.",
+    "linkedin": "https://linkedin.com/in/nickedpalmer"
+  },
+  "stripeSponsoredLink": "",
+  "stripeCityProLink": "",
+  "stripeFeaturedMonthlyLink": "https://buy.stripe.com/fZu6oG22SgWcgxSbYBa3u1I",
+  "stripeFeaturedAnnualLink": "https://buy.stripe.com/4gMcN49vk8pG4Pa0fTa3u1J",
+  "stripeCityProMonthlyLink": "https://buy.stripe.com/3cI7sKbDsbBSepK7Ila3u1K",
+  "stripeCityProAnnualLink": "https://buy.stripe.com/4gM3cucHw5du6XigeRa3u1L",
+  "stripeFeaturedProductId": "prod_UL8mJjk1UGyEZg",
+  "stripeCityProProductId": "prod_UL8mN2g8QIV1wW",
+  "stripeFeaturedMonthlyPriceId": "price_1TMSUjCIgRyRDQ2PoEipAdRU",
+  "stripeFeaturedAnnualPriceId": "price_1TMSUlCIgRyRDQ2PngoVrKFj",
+  "stripeCityProMonthlyPriceId": "price_1TMSUmCIgRyRDQ2PCXOErurr",
+  "stripeCityProAnnualPriceId": "price_1TMSUoCIgRyRDQ2PlRg30ew2",
+  "pricing": {
+    "featuredMonthlyUsd": 89,
+    "featuredAnnualUsd": 801,
+    "cityProMonthlyUsd": 249,
+    "cityProAnnualUsd": 2241
+  },
+  "listmonkListId": "57",
+  "listmonkTplMagicLink": "15",
+  "listmonkTplLeadNotify": "16",
+  "listmonkTplProviderWelcome": "17",
+  "ga4MeasurementId": "G-M9537MJRPZ",
+  "turnstileSitekey": "",
+  "turnsiteSitekey": "",
+  "googleAnalyticsId": "G-M9537MJRPZ",
+  "foundedYear": 2026,
+  "listings": {
+    "schema": [
+      {
+        "key": "methods_offered",
+        "type": "multi_enum",
+        "label": "NDT Methods Offered",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "Ultrasonic Testing (UT)",
+          "Radiographic Testing (RT)",
+          "Magnetic Particle (MT)",
+          "Liquid Penetrant (PT)",
+          "Eddy Current (ET)",
+          "Visual Testing (VT)",
+          "Phased Array UT",
+          "Time-of-Flight Diffraction"
+        ],
+        "scrape_hint": "Extract from 'Services', 'Capabilities', or 'Methods' sections; map common acronyms (UT, RT, MT, PT, ET, VT, PAUT, TOFD) to enum values."
+      },
+      {
+        "key": "industries_served",
+        "type": "multi_enum",
+        "label": "Industries Served",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "Oil & Gas",
+          "Aerospace",
+          "Power Generation",
+          "Manufacturing",
+          "Infrastructure (Bridges/Pipelines)",
+          "Marine/Offshore",
+          "Petrochemical",
+          "Mining"
+        ],
+        "scrape_hint": "Look in 'Industries' or 'Markets' sections; map sector keywords to enum."
+      },
+      {
+        "key": "asnt_level_iii",
+        "type": "boolean",
+        "label": "ASNT Level III on Staff",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Search for 'Level III', 'Level 3', 'ASNT III' in personnel/certifications; true if mentioned."
+      },
+      {
+        "key": "iso_9712_certified",
+        "type": "boolean",
+        "label": "ISO 9712 Certified Personnel",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for 'ISO 9712' or 'EN 4179' compliance mentions."
+      },
+      {
+        "key": "years_in_business",
+        "type": "number",
+        "label": "Years in Business",
+        "display": "text",
+        "facet": false,
+        "unit": "years",
+        "scrape_hint": "Calculate from 'Founded YYYY' or 'Established YYYY' dates; default null if absent."
+      },
+      {
+        "key": "service_radius_miles",
+        "type": "number",
+        "label": "Service Radius (miles)",
+        "display": "text",
+        "facet": false,
+        "unit": "miles",
+        "scrape_hint": "Look for 'serves X mile radius', state lists, or 'nationwide'; map 'nationwide' to 3000."
+      },
+      {
+        "key": "emergency_response",
+        "type": "boolean",
+        "label": "24/7 Emergency Callout",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Search for '24/7', 'emergency response', 'after hours'; true if mentioned."
+      },
+      {
+        "key": "quality_certifications",
+        "type": "multi_enum",
+        "label": "Quality System Certifications",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "ISO 9001",
+          "NADCAP",
+          "ASME Section V",
+          "API QR",
+          "PED Certified",
+          "None Listed"
+        ],
+        "scrape_hint": "Extract from 'Quality', 'Certifications', or 'Accreditations' sections."
+      },
+      {
+        "key": "employee_count",
+        "type": "enum",
+        "label": "Company Size (Employees)",
+        "display": "badge",
+        "facet": true,
+        "enum": [
+          "1-10",
+          "11-50",
+          "51-200",
+          "201-500",
+          "500+",
+          "Not disclosed"
+        ],
+        "scrape_hint": "Extract from About page or LinkedIn-style company-size mentions; bucket numeric values."
+      },
+      {
+        "key": "equipment_capabilities",
+        "type": "multi_enum",
+        "label": "Specialized Equipment",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "Phased Array UT",
+          "TOFD (Time-of-Flight Diffraction)",
+          "Digital Radiography",
+          "Computed Radiography",
+          "Borescope/RVI",
+          "Drone Inspection",
+          "Robotic Crawlers",
+          "None Listed"
+        ],
+        "scrape_hint": "Look in 'Equipment', 'Technology', or capability lists; map specific tool names to enum."
+      }
+    ]
+  }
+}

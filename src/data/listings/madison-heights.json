@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "magnachek-inc-madison-heights",
+    "name": "Magnachek, Inc.",
+    "city": "madison-heights",
+    "state": "MI",
+    "address": "32701 Edward Avenue, Madison Heights, MI 48071",
+    "lat": 42.5335652,
+    "lng": -83.102617,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provider of Nondestructive Testing (NDT) services.",
+    "certifications": [],
+    "services": [
+      "NDT Services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:27:31",
+    "sentiment": null
+  }
+]

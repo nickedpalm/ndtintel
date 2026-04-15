@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "dbi-inc-lincoln",
+    "name": "DBI, Inc.",
+    "city": "lincoln",
+    "state": "NE",
+    "address": "5330 North 57th Street, Lincoln, NE 68507",
+    "lat": 40.8664677,
+    "lng": -96.6417641,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Service provider for nondestructive testing (NDT) services.",
+    "certifications": [],
+    "services": [
+      "NDT services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:28:24",
+    "sentiment": null
+  }
+]

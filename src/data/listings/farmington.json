@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "custom-technologies-llc-farmington",
+    "name": "Custom Technologies LLC",
+    "city": "farmington",
+    "state": "MO",
+    "address": "4984 Hillsboro Road, Farmington, MO 63640",
+    "lat": 37.8286039,
+    "lng": -90.4357813,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Service provider for nondestructive testing in Farmington, Missouri.",
+    "certifications": [],
+    "services": [
+      "Nondestructive testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:41",
+    "sentiment": null
+  }
+]

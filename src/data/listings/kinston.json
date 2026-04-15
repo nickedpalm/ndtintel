@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "spatial-integrated-systems-inc-kinston",
+    "name": "Spatial Integrated Systems, Inc.",
+    "city": "kinston",
+    "state": "NC",
+    "address": "PO Box 5635, Kinston, NC 28503-5635",
+    "lat": 35.2626635,
+    "lng": -77.5816353,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Manufacturer, distributor, and service provider of nondestructive testing services.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:12",
+    "sentiment": null
+  }
+]

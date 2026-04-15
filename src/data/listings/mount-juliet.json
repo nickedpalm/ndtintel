@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "world-testing-inc-mount-juliet",
+    "name": "World Testing, Inc.",
+    "city": "mount-juliet",
+    "state": "TN",
+    "address": "70 E Hill St., Mount Juliet, TN 37122",
+    "lat": 36.20228,
+    "lng": -86.5064218,
+    "phone": "(615) 754-4147",
+    "website": "https://www.worldtesting.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Industrial testing firm offering nondestructive and destructive testing, structural steel inspections, serving Tennessee and surrounding states.",
+    "certifications": [],
+    "services": [
+      "NDT",
+      "Destructive testing",
+      "Structural steel inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:27",
+    "sentiment": null
+  }
+]

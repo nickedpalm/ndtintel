@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "waygate-technologies-cincinnati",
+    "name": "Waygate Technologies",
+    "city": "cincinnati",
+    "state": "OH",
+    "address": "",
+    "lat": 39.1014537,
+    "lng": -84.5124602,
+    "phone": "713-625-4200",
+    "website": "http://waygate-tech.com/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Inspection company providing non-destructive testing services in Cincinnati, OH.",
+    "certifications": [],
+    "services": [
+      "NDT inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:25:39",
+    "sentiment": null
+  }
+]

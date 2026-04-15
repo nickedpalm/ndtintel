@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "wdp-associates-manassas",
+    "name": "WDP & Associates",
+    "city": "manassas",
+    "state": "VA",
+    "address": "10621 Gateway Blvd., Suite 200, Manassas, VA 20110",
+    "lat": 38.7509488,
+    "lng": -77.4752667,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Service provider for Nondestructive Testing (NDT) services.",
+    "certifications": [],
+    "services": [
+      "Nondestructive Testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-15 12:26:20",
+    "sentiment": null
+  }
+]
