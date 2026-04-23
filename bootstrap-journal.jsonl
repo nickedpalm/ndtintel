@@ -27,3 +27,18 @@
 {"ts": "2026-04-15T14:05:17+00:00", "step": "content.generate", "phase": 1, "action": "complete", "result": "created", "duration_ms": 1699510, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/src/content"}
 {"ts": "2026-04-15T14:29:25+00:00", "step": "content.faqs", "phase": 1, "action": "complete", "result": "created", "duration_ms": 47223, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/src/data/faqs.json"}
 {"ts": "2026-04-15T14:29:26+00:00", "step": "content.interlink", "phase": 1, "action": "complete", "result": "created", "duration_ms": 1202, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel/.interlink-stamp"}
+{"ts": "2026-04-15T14:31:19+00:00", "step": "git.commit_push", "phase": 5, "action": "complete", "result": "created", "duration_ms": 1529, "resource_id": "git@github.com:nickedpalm/ndtintel.git"}
+{"ts": "2026-04-15T14:33:09+00:00", "step": "stripe.webhook", "phase": 4, "action": "complete", "result": "linked", "duration_ms": 129, "resource_id": "we_1TMSUqCIgRyRDQ2PDyUwd06w"}
+{"ts": "2026-04-15T14:36:43+00:00", "step": "cf.env_vars", "phase": 4, "action": "complete", "result": "created", "duration_ms": 1838, "resource_id": "ndtintel"}
+{"ts": "2026-04-15T14:39:03+00:00", "step": "cf.env_vars", "phase": 4, "action": "complete", "result": "created", "duration_ms": 1100, "resource_id": "ndtintel"}
+{"ts": "2026-04-15T14:40:30+00:00", "step": "listmonk.api_user", "phase": 4, "action": "complete", "result": "linked", "duration_ms": 65, "resource_id": "ndtintel-api"}
+{"ts": "2026-04-15T14:40:30+00:00", "step": "listmonk.list", "phase": 4, "action": "complete", "result": "linked", "duration_ms": 71, "resource_id": "57"}
+{"ts": "2026-04-15T14:40:31+00:00", "step": "listmonk.templates", "phase": 4, "action": "complete", "result": "linked", "duration_ms": 27, "resource_id": "15,16,17"}
+{"ts": "2026-04-15T14:40:31+00:00", "step": "stripe.sync", "phase": 4, "action": "complete", "result": "linked", "duration_ms": 10, "resource_id": "prod_UL8mJjk1UGyEZg"}
+{"ts": "2026-04-15T14:40:32+00:00", "step": "cf.env_vars", "phase": 4, "action": "complete", "result": "created", "duration_ms": 644, "resource_id": "ndtintel"}
+{"ts": "2026-04-15T17:26:57+00:00", "step": "listmonk.templates", "phase": 4, "action": "complete", "result": "created", "duration_ms": 354, "resource_id": "15,16,18"}
+{"ts": "2026-04-15T17:27:32+00:00", "step": "cf.env_vars", "phase": 4, "action": "complete", "result": "created", "duration_ms": 636, "resource_id": "ndtintel"}
+{"ts": "2026-04-15T17:33:38+00:00", "step": "listmonk.templates", "phase": 4, "action": "complete", "result": "created", "duration_ms": 179, "resource_id": "15,16,20"}
+{"ts": "2026-04-15T17:33:59+00:00", "step": "cf.env_vars", "phase": 4, "action": "complete", "result": "created", "duration_ms": 586, "resource_id": "ndtintel"}
+{"ts": "2026-04-15T20:47:53+00:00", "step": "content.images", "phase": 1, "action": "complete", "result": "failed", "duration_ms": 1131026, "error": "images.py ['--all-articles', '--config', '/home/nick/tools/directory-factory/configs/ndtintel.yaml'] failed (exit 1)"}
+{"ts": "2026-04-16T00:27:55+00:00", "step": "local.template_sync", "phase": 1, "action": "complete", "result": "created", "duration_ms": 39, "resource_id": "/home/nick/tools/directory-factory/verticals/ndtintel"}

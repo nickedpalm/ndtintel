@@ -4,7 +4,7 @@ import FAQAccordion from '~/components/directory/FAQAccordion.astro';
 import LightHero from '~/components/directory/LightHero.astro';
 import config from '~/config';
 import citiesData from '~/data/cities.json';
-import { titleCase, articleFor } from '~/utils/utils';
+import { titleCase, articleFor, smartLower} from '~/utils/utils';
 
 const totalCities = citiesData.length;
 
@@ -169,7 +169,7 @@ const metadata = {
       },
       {
         question: 'Who sees my listing?',
-        answer: `Primarily ${config.buyerPersona} searching for ${config.name.toLowerCase()} in their city. Traffic is high-intent — people don't search ${config.primaryKeyword} by city unless they're about to hire one.`,
+        answer: `Primarily ${config.buyerPersona} searching for ${smartLower(config.name)} in their city. Traffic is high-intent — people don't search ${config.primaryKeyword} by city unless they're about to hire one.`,
       },
       {
         question: `Do I need to be ${config.primaryCredential} certified?`,
